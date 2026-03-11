@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseConf 2027 — Event Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="quick-nav" id="quickNav">
+      <a href="#hero">Home</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#tickets">Tickets</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌓</button>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="gradient-layer"></div>
+        <div class="floating-badge badge-left">Limited Seats</div>
+        <div class="floating-badge badge-right">Early Bird Ends in 48h</div>
+        <div class="hero-content parallax" data-speed="0.15">
+          <p class="eyebrow">Tech Conference Platform Experience</p>
+          <h1>PulseConf 2027</h1>
+          <p class="tagline">Where AI, Web, and Design leaders build the next decade together.</p>
+          <p class="event-meta">
+            <span>📅 12–13 Oct 2027</span>
+            <span>📍 Berlin Innovation Hub</span>
+          </p>
+          <div class="stats-row">
+            <div class="countdown" id="countdown"></div>
+            <div class="attendees" id="attendeeCount">1,248 attendees registered</div>
+          </div>
+          <div class="hero-cta">
+            <a href="#tickets" class="btn btn-primary">Get Tickets</a>
+            <a href="#schedule" class="btn btn-secondary">View Schedule</a>
+          </div>
+          <div class="dynamic-stats">
+            <div><strong id="statSpeakers">42</strong><span>Speakers</span></div>
+            <div><strong id="statSessions">64</strong><span>Sessions</span></div>
+            <div><strong id="statLive">1,248</strong><span>Attendees</span></div>
+          </div>
+          <div class="avatar-stream" id="avatarStream"></div>
+        </div>
+        <a href="#speakers" class="scroll-indicator" aria-label="Scroll to speakers">
+          <span></span>
+        </a>
+      </section>
+
+      <section id="speakers" class="section">
+        <div class="section-head">
+          <h2>Featured Speakers</h2>
+          <div class="filter-group" id="speakerFilters"></div>
+        </div>
+        <div class="speaker-grid" id="speakerGrid"></div>
+      </section>
+
+      <section id="schedule" class="section">
+        <div class="section-head sticky-head">
+          <h2>Smart Agenda Timeline</h2>
+          <div class="tabs" id="scheduleTabs"></div>
+        </div>
+        <div class="track-filters" id="trackFilters"></div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section id="tickets" class="section">
+        <div class="section-head">
+          <h2>Ticket Pricing</h2>
+          <label class="toggle-wrap">
+            <span>Regular</span>
+            <input id="priceToggle" type="checkbox" />
+            <span class="toggle-switch"></span>
+            <span>Early Bird</span>
+          </label>
+        </div>
+        <div class="ticket-grid" id="ticketGrid"></div>
+      </section>
+    </main>
+
+    <dialog id="speakerModal" class="modal">
+      <article class="modal-card" id="modalContent"></article>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
